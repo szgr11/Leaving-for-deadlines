@@ -1,0 +1,19 @@
+name: Build Mac app
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test and build native app
+        run: bash build.command
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Leaving-for-Deadlines-Mac
+          path: build/Leaving-for-Deadlines.zip
