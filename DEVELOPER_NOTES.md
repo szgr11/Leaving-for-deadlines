@@ -16,3 +16,17 @@ An attorney has three hearings at different courthouses. Calculate each leg, par
 
 ## Validation before AI expansion
 Test multi-stop days, changing traffic, missing addresses, overlapping and geographically infeasible events, calendar edits, offline operation, sleeping Macs, and notification delivery. Compare predicted and actual arrival times with user consent. Preserve local privacy and avoid required subscriptions or personal API keys. Prioritize dependable mobile alerts and conflict detection before optional AI features.
+
+## Future Functions Development — release checklist
+Keep this backlog across releases. Review it before every build and upload; implement and test selected items, record deferred items explicitly, and update release notes. Do not mark an item complete merely because it is documented.
+
+- [ ] Dynamic traffic-aware alarms and reliable fallback behavior.
+- [ ] Event-type presets, preparation alarms, parking/security and customizable arrival buffers.
+- [ ] Multi-stop itinerary planning and recalculation when appointments run late.
+- [ ] Geographic conflict detection with actionable warnings.
+- [ ] iPhone companion and reliable mobile notifications, subject to platform constraints.
+- [ ] Calendar event classification, missing-address handling and manual overrides.
+- [ ] Real-world commute and notification reliability testing.
+- [ ] Optional AI/agent interoperability after core reliability is established.
+
+Next release priority: sequential appointments, geographic conflicts, and configurable preparation buffers; assess mobile notification feasibility in parallel. Preserve unfinished items for subsequent releases.
